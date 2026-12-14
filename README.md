@@ -33,6 +33,7 @@ Court Registries:
 Email and Phone Numbers:
 - https://github.com/sundowndev/phoneinfoga 
 - https://epieos.com
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 - https://github.com/megadose/holehe
 - https://hunter.io
 - https://rocketreach.co
